@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Mas Projo, Rumah yang Selalu Aku Pilih ❤️</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #ff9a9e, #fad0c4);
+  color: #333;
+  text-align: center;
+}
+section {
+  padding: 60px 20px;
+}
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+.hero h1 {
+  font-size: 2.5em;
+}
+.hero h2 {
+  font-weight: 300;
+}
+.card {
+  background: white;
+  margin: 20px auto;
+  padding: 25px;
+  border-radius: 20px;
+  max-width: 650px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+.gallery img {
+  width: 100%;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+button {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #ff6b81;
+  color: white;
+  cursor: pointer;
+  font-size: 16px;
+}
+footer {
+  padding: 20px;
+  font-size: 14px;
+}
+.hidden {
+  display: none;
+}
+.hearts {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 999;
+}
+
+.heart {
+  position: absolute;
+  bottom: -20px;
+  font-size: 20px;
+  animation: floatUp 8s linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(0.8);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-110vh) scale(1.4);
+    opacity: 0;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Untuk Mas Projo </h1>
+  <h2>Rumah yang Selalu Aku Pilih ❤️</h2>
+  <p>Happy Birthday untuk laki-laki yang selalu Meperjuangkan ku.</p>
+    <p>25 Tahun penuh perjuangan dan pencapaian terimakasih sudah hadir dan sudah ada didunia ini</p>
+  <button onclick="document.getElementById('music').play()">Play Lagu 🎵</button>
+</section>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+  <source src="lagu.mp3" type="audio/mpeg">
+</audio>
+
+<!-- STORY -->
+<section>
+  <div class="card">
+    <h2>OUR JOURNEY</h2>
+    <p>
+      Ga kerasa ldr sudah hampir 2 tahun tak terasa 
+Tahun kedua ngerasa ultah ldr meskipun sebelum juga ldr 
+Adek kangen mas pwngen cepet ketemu masih setahun lagi kan 
+tapi rasanya lama bgt ya yang semoga penantian kita membuahkan hasil ya mas 
+semoga kita bisa nikah bisa satu atap bisa hidup bersama bukan hanya tinggal bersama 
+      8 tahun kita jalan bareng, bukan tanpa alasan.
+      Kita tumbuh, kita belajar, kita pernah capek,
+      tapi gak pernah berhenti milih satu sama lain.
+    </p>
+    <p>
+      Sekarang kamu di Jepang, aku di Indonesia.
+      Jarak jauh, waktu beda, tapi hati kita tetap sama.
+      Dan itu bukan hal kecil.
+    </p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+  <div class="card">
+    <h2>Our Memories <3 </H2>
+    <img src="foto1.jpg">
+    <img src="foto2.jpg">
+    <img src="foto3.jpg">
+    <img src="foto4.jpg">
+    <img src="foto5.jpg">
+    <img src="foto6.jpg">
+     <img src="foto7.jpg">
+      <img src="foto8.jpg">
+       <img src="foto9.jpg">
+     <img src="foto10.jpg">
+     <img src="foto11.jpg">
+      <img src="foto12.jpg">
+       <img src="foto13.jpg">
+        <img src="foto14.jpg">
+    <p> SINCE 2018 TO 2026 </p>
+  </div>
+</section>
+
+<!-- WISH -->
+<section>
+  <div class="card">
+    <h2>Doaku untuk Kamu</h2>
+    <p>
+      Aku cuma mau kamu sehat di sana.
+      Semua usaha kamu di Jepang terbayar.
+      Kamu kuat jalanin semuanya, dan tetap jadi kamu yang aku kenal.
+    </p>
+    <p>
+      Tahun depan kita nikah.
+      Dan setelah itu, aku akan nyusul kamu.
+      Kita mulai hidup yang baru, tanpa jarak.😚
+    </p>
+  </div>
+</section>
+
+<!-- LOVE MESSAGE -->
+<section>
+  <div class="card">
+    <h2>Untuk Kamu</h2>
+    <p>Harapan di umurmu yang 25 ini
+Semoga mas panjang umur bisa menua bareng adek semoga cita2 mas dan cita2 kita tercapai nggeh bisa nikah bisa beli rumah bisa beli mobil bisa beli apapun yang kita pengen 
+Bisa beli kamera dj osmo kita kaya kita bahagia bisa saving banyak uang
+Tentu nya kita sehat itu yang paling penting harus jaga makan rutin olahraga nggeh 
+Kalo bisa beli vitamin suplemen kesehatan biar ga gampang sakit 
+Terus stay setia nggeh Karena rezeki mu itu juga karna kamu ga main wanita juga ga judi juga nggak mabuk
+Dan tetep royal ke adik karena setiap kamu kasih apa apa ke adik aku selalu doa akan diberi rezeki lebih banyak 
+Karena mas buat adek bahagia hihi😜😚
+Dan lagi semoga Tuhan memberkati nya apapun kepercayaan mas asal bagus aku tau mas orang baik semoga selalu jadi pribadi yang berhati baik selalu punya rasa empati tinggi ke orang lain
+Tetep jadi orang introvert perbanyak networking biar kerja Nya juga dapat banyak lowker 
+Semoga bisa bahasa jepang yang Level sulit bggeh biar bisa bawa adik kejepang meskipun adik ini juga lagi belajar
+Apalagi nggeh?
+Susah menggambarkan rasanya 
+Kaya mas juga tau adik sesayang apa sama mas begitupun sebaliknya 
+Duniaku itu Kamu jadi kalau kamu kenapa kenapa duniaku juga pasti ga baik2 Aja 
+Kalo cinta kita ga se dalam itu mungkin kita Gabisa sejauh ini Beribu maaf terucap beribu memaafkan pun juga terucap 
+Oh nggh mas tolong lebih Sabar nggeh jangan suka emosi an nyauri omongaj sing Alus 
+Aku Wis muni mas duniaku bayangke duniaku bantak2 kasar ? 
+Bukan dramatis mesti yo nangis Ojo Aneh mas 🥹please berubah kanggo aku kanggo koe😊
+Dan lagi sering2 post ulang tentang adik 
+Kamu tau ga rasanya setiap buka ig atau TikTok kamu ga posting ulang swedih rasanya 
+Apalagi kamu udah jarang posting kalo disuruh Aja ☺️
+Sudah lah Selamat ulang Tahun cintaku cinta terakhirku 
+😍😚😚😚😚😚😗😗😗beribu emot pun tak bisa mambandingi rasa sayangku 😜</p>
+    <p>
+      Kita bukan hubungan yang sempurna.
+      Tapi kita jujur, kita setia,
+      dan kita gak pernah main-main soal perasaan.
+    </p>
+    <p>
+      Kamu bukan cuma pasangan aku.
+      Kamu adalah rumah yang selalu aku pilih,
+      bahkan di saat semuanya gak mudah.
+    </p>
+  </div>
+</section>
+
+<!-- SECRET MESSAGE -->
+<section>
+  <div class="card">
+    <h2>Pesan Rahasia 🔒</h2>
+    <button onclick="document.getElementById('secret').style.display='block'">Klik ya</button>
+    <p id="secret" class="hidden">
+      Terima kasih sudah jadi laki-laki yang selalu jaga aku.
+      Aku bangga punya kamu.
+      Dan aku gak sabar buat hidup bareng kamu selamanya.
+    </p>
+  </div>
+</section>
+
+<footer>
+  Dibuat dengan ❤️ oleh calon istrimu
+</footer>
+<div class="hearts">
+  <span class="heart" style="left:10%; animation-delay:0s;">❤️</span>
+  <span class="heart" style="left:20%; animation-delay:2s;">💖</span>
+  <span class="heart" style="left:35%; animation-delay:4s;">💕</span>
+  <span class="heart" style="left:50%; animation-delay:1s;">❤️</span>
+  <span class="heart" style="left:65%; animation-delay:3s;">💗</span>
+  <span class="heart" style="left:80%; animation-delay:5s;">💘</span>
+  <span class="heart" style="left:90%; animation-delay:2s;">❤️</span>
+</div>
+</body>
+</html>
